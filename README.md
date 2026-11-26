@@ -1,4 +1,4 @@
-# Thomas Cook - Hotel Booking Portal (corrected build, v1.1.0)
+# Thomas Cook - Hotel Booking Portal
 
 A full-stack hotel booking portal: Spring Boot + Angular + MySQL.
 Browse hotels, check live availability for the selected dates, book a
